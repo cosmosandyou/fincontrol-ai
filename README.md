@@ -5,7 +5,7 @@ FinControl AI is a finance-controls demonstration project for reconciliation, ex
 ## What it demonstrates
 
 - Reconciliation across payments, bank statements, and general ledger
-- Determininistic control checks for missing, duplicate, delayed, FX, and classification issues
+- Deterministic control checks for missing, duplicate, delayed, FX, and classification issues
 - Explainable risk scores and recommended next actions
 - Isolation Forest anomaly scoring for unusual transaction patterns
 - A Streamlit dashboard with executive, reconciliation, exception, anomaly, regulatory, and investigator views
@@ -61,7 +61,7 @@ git push -u origin main
 
 Do not commit `.streamlit/secrets.toml`, API keys, bank data, or customer data. This repository intentionally contains synthetic data only.
 
-## Demo talking points
+## How the solution works
 
 1. The pipeline reconciles payments against bank and ledger records, then creates an auditable exception table.
 2. Risk scores combine deterministic financial-control failures with an explainable anomaly signal.
